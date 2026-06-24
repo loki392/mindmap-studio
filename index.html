@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>MindMap Studio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>MindMap Studio</h1>
+
+    <div class="add-task">
+        <input type="text" id="taskInput" placeholder="Enter Task">
+        <button onclick="addTask()">Add Task</button>
+    </div>
+
+    <div class="board">
+
+        <div class="column" id="todo">
+            <h2>To Do</h2>
+
+            <div class="task">
+                Learn Python
+            </div>
+
+            <div class="task">
+                Project Submission
+            </div>
+        </div>
+
+        <div class="column" id="progress">
+            <h2>In Progress</h2>
+
+            <div class="task">
+                Frontend Design
+            </div>
+        </div>
+
+        <div class="column" id="done">
+            <h2>Done</h2>
+
+            <div class="task">
+                Install Python
+            </div>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
